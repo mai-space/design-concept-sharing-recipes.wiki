@@ -2,7 +2,6 @@
 
 ***
 
-![Code on a Computer](https://media.giphy.com/media/xVRRDVP6lqtNQJrzN7/giphy.gif)
 ### Über das Projekt
 Datenschutz, Privatsphäre, Verschlüsselung. Aktuelle Probleme, die die Menschen zur Zeit beschäftigen. Der alltägliche Datenverkehr wird über die großen Unternehmen ermöglicht und kontrolliert.
 Wer kommunizieren will, muss das meist durch die Abwesenheit von Alternativen über die bereitgestellten Kanäle tun. Die Alternativen die es gibt, sind meist nur rudimentär implementiert oder spärlich etabliert. Sensible Daten, wie zum Beispiel persönliche Erinnerungen, werden unbedacht mit Dritten geteilt. Dabei gibt es schon längst die technologische Möglichkeit, die Kommunikation über eine verschlüsselte, von fremden Servern unabhängig zu etablieren.
@@ -38,7 +37,6 @@ Die Implementierung ist mit viel Aufwand verbunden, leider kommt man ohne einen 
 
 ***
 # ⚠️⚠️⚠️ WIP
-![Ouf](https://media.giphy.com/media/VEcTFNFG6SJAQjcBTV/giphy.gif)
 ### Die Dokumentation
 
 
@@ -46,6 +44,3 @@ Die Implementierung ist mit viel Aufwand verbunden, leider kommt man ohne einen 
 
 ![Breath in](https://media.giphy.com/media/4Zki4FNMTtJCn85jLQ/giphy.gif)
 ### Das Fazit
-
-
-![Feedback welcome](https://media.giphy.com/media/VeSW2dMVQg7nZURTgV/giphy.gif)
