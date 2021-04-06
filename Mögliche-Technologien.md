@@ -1,3 +1,4 @@
+# [⚠️WIP⚠️] 
 ### [💾 IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API/Using_IndexedDB)
 * Vorteile: Kann Daten speichern und alle Operationen einer Normalen Datenbank mit Ausnahme von LIKE Operationen.
 * Nachteile: Wird auch geleert wenn der Nutzer einen Request macht oder die PWA deinstalliert -> Eine DB auf dem Smartphone ist nur begrenzt die Lösung des Problems... Das Importieren und Exportieren von Rezepten würde dem Nutzer jedoch zusätzlich die Möglichkeit bieten Rezepte zu verwahren und einen präferierten Service als Backup Lösung zu nutzen.
