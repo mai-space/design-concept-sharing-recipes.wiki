@@ -46,7 +46,7 @@
 
 ***
 
-### [🛎 Pushy](https://pushy.me/)
+### [🔔 Pushy](https://pushy.me/)
 * Vorteile: Push Notifications ohne Google und eine weitverbreitete Lösung.
 * Nachteile: - 
 
