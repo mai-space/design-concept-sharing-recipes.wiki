@@ -1,4 +1,3 @@
-[![forthebadge](https://forthebadge.com/images/badges/you-didnt-ask-for-this.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/powered-by-responsibility.svg)](https://forthebadge.com) [![forthebadge](https://forthebadge.com/images/badges/makes-people-smile.svg)](https://forthebadge.com)
 ![Developer greeting](https://media.giphy.com/media/WtTnAfZn6aVJfBzlN3/giphy.gif)
 
 ***
