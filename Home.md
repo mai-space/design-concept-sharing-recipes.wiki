@@ -39,7 +39,7 @@ Die Weiterentwicklung von P2P hat das Potential weitere Entwicklungen in diesem 
 Die Implementierung ist mit viel Aufwand verbunden, leider kommt man ohne einen Broker und Provider in der Struktur des Webs nicht aus. Mein Wunsch ist es, ein Framework zu schaffen, welches die Probleme vor denen unser Team letztes Semester stand löst. Ich glaube daran das P2P ein wichtige Alternative ist und es wert ist, dass man sich mit ihr beschäftigt. Auch die Entwicklung eines Nutzerorientierten Interfaces begeistert mich und wird wahrscheinlich mich für den Rest meines Lebens begleiten.   
 
 ***
-
+# ⚠️⚠️⚠️ WIP
 ![Ouf](https://media.giphy.com/media/VEcTFNFG6SJAQjcBTV/giphy.gif)
 ### Die Dokumentation
 
