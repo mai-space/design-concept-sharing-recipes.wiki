@@ -9,9 +9,9 @@
 * [🗣 Feedback](https://github.com/Inf166/PPSS21Mai/labels/Feedback)
 
 ### Projektphasen Issues
-0. [Projektplanung](https://github.com/Inf166/PPSS21Mai/labels/Projektplanung)
-1. [Domänenanalyse](https://github.com/Inf166/PPSS21Mai/labels/Dom%C3%A4nenanalyse)
-2. [Konzeptuelles Design](https://github.com/Inf166/PPSS21Mai/labels/Konzeptuelles%20Design)
-3. [Interface Design](https://github.com/Inf166/PPSS21Mai/labels/Interface%20Design)
-4. [Dokumentation](https://github.com/Inf166/PPSS21Mai/labels/Dokumentation)
-5. [Präsentation](https://github.com/Inf166/PPSS21Mai/labels/Pr%C3%A4sentation)
+0. [Projektplanung](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F1+)
+1. [Domänenanalyse](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F2)
+2. [Konzeptuelles Design](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aopen+is%3Aissue+project%3AInf166%2FPPSS21Mai%2F3)
+3. [Interface Design](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F4+)
+4. [Dokumentation](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F5)
+5. [Präsentation](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F6)
