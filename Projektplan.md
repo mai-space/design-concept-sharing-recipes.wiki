@@ -48,4 +48,4 @@ Jedoch arbeite ich in diesem Projekt hauptsächlich Agil, dementsprechen können
 #### ENDE / Abgabe
 - KW 28
 
-## Für die aktuellen Aufgaben und die aktuelle Phase bitte in die [Projekte](https://github.com/Inf166/PPSS21Mai/projects?query=is%3Aopen+sort%3Acreated-asc) und die [Issues](https://github.com/Inf166/PPSS21Mai/issues) schauen.
+_Für die aktuellen Aufgaben und die aktuelle Phase bitte in die [Projekte](https://github.com/Inf166/PPSS21Mai/projects?query=is%3Aopen+sort%3Acreated-asc) und die [Issues](https://github.com/Inf166/PPSS21Mai/issues) schauen._
