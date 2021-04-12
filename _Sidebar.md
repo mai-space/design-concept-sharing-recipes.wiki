@@ -15,5 +15,5 @@
 1. [Domänenanalyse](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F2)
 2. [Konzeptuelles Design](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aopen+is%3Aissue+project%3AInf166%2FPPSS21Mai%2F3)
 3. [Interface Design](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F4+)
-4. [Dokumentation](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F5)
-5. [Präsentation](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F6)
+4. [Dokumentation und Präsentation](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F5)
+5. [Abschluss und Fazit](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F6)
