@@ -17,3 +17,7 @@
 3. [Interface Design](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F4+)
 4. [Dokumentation und Präsentation](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F5)
 5. [Abschluss und Fazit](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F6)
+
+### Praxisseminar Beiträge
+* [📚 Praxisseminar](https://github.com/Inf166/PPSS21Mai/projects/7)
+* [🧩 Artefakte](https://github.com/Inf166/PPSS21Mai/tree/main/Artefakte/Praxisseminar)
