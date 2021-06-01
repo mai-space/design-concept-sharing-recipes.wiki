@@ -2,6 +2,7 @@
 * [Arbeitsmatrix](https://github.com/Inf166/PPSS21Mai/blob/main/Artefakte/Zeiterfassung/Arbeitsmatrix.md)
 * [Mögliche Technologien](https://github.com/Inf166/PPSS21Mai/wiki/M%C3%B6gliche-Technologien)
 * [Projektplan](https://github.com/Inf166/PPSS21Mai/wiki/Projektplan)
+* [Roadmap](https://github.com/Inf166/PPSS21Mai/wiki/Roadmap)
 
 ## Shortcuts
 * [🚨 Akute Probleme](https://github.com/Inf166/PPSS21Mai/labels/Problem)
