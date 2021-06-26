@@ -3,6 +3,7 @@
 * [Mögliche Technologien](https://github.com/Inf166/PPSS21Mai/wiki/M%C3%B6gliche-Technologien)
 * [Projektplan](https://github.com/Inf166/PPSS21Mai/wiki/Projektplan)
 * [Roadmap](https://github.com/Inf166/PPSS21Mai/wiki/Roadmap)
+* [Mobile Prototype](https://www.figma.com/proto/0X6qAEbIXbhXPiSl1BfNGV/Praxisprojekt?node-id=101%3A3243&scaling=scale-down&page-id=101%3A3057)
 
 ## Shortcuts
 * [🚨 Akute Probleme](https://github.com/Inf166/PPSS21Mai/labels/Problem)
