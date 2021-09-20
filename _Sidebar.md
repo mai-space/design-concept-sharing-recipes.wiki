@@ -4,6 +4,7 @@
 * [Projektplan](https://github.com/Inf166/PPSS21Mai/wiki/Projektplan)
 * [Roadmap](https://github.com/Inf166/PPSS21Mai/wiki/Roadmap)
 * [Mobile Prototype](https://www.figma.com/proto/0X6qAEbIXbhXPiSl1BfNGV/Praxisprojekt?node-id=101%3A3243&scaling=scale-down&page-id=101%3A3057)
+* [Ideen für die Bachelorarbeit](https://github.com/Inf166/PPSS21Mai/wiki/Ideen-f%C3%BCr-die-Bachelorarbeit)
 
 ## Shortcuts
 * [🚨 Akute Probleme](https://github.com/Inf166/PPSS21Mai/labels/Problem)
