@@ -22,6 +22,17 @@
 * Wird auf Live deployed wird ein Backup erstellt und auf Backup Deployed, das bisherige Backup wird mit einem Datum/Nummer versehen und archiviert
 * Da Main jetzt zum neuen Dev wird, wird auch die Datenbank von Main erneut für Dev kopiert und für die lokale Entwicklung genutzt.
 
+## Pull-Request Stategie:
+* The perfect commit
+* Fast Forward merge eines PRs
+* [WIP][FEATURE][TASK][BUGFIX] A strong commit message
+    Tasks:
+    * xy
+    * xy
+    * xy
+  
+    Refs: #41
+
 ## Zusammenarbeit mit Issues
 * Gearbeitet wird in Sprints
 * Issues werden priorisiert
