@@ -1,11 +1,11 @@
 ![Developer greeting](https://media.giphy.com/media/WtTnAfZn6aVJfBzlN3/giphy.gif)
 
 ***
-# ⚠️⚠️⚠️ WIP
-### Über das Projekt
-
-### Die Vision und das Ziel  
-
-### Die Dokumentation
-
-### Das Fazit
+Durch die zunehmende Globalisierung erlebt die Gesellschaft den Verlust von Kultur und Tradition. Online Rezepte ersetzen Framilienrezepte. Hier angesetzt, soll durch ein ergonomisches, interaktives System zum Austausch und Weitergabe des Wissens und den Erfahrungen der Familie, das Problem des Kultur- und Traditionsverlusts adressiert und reduziert werden.
+Um die Weitergabe und den Austausch zu erleichtern, müssen die in diesem Gebiet klassischen Probleme untersucht und gelöst werden. Darunter fallen Probleme wie: der Import und Export, die Einheitlichkeit der Rezepte und damit gesteigerte Lesbarkeit, den Aufbau eines Kochbuchs, die kritische Auseinandersetzung mit Inhalten, aber auch die persönliche Verbindung zu dem gebündelten Wissen. Auf die Anlehung an Kochbücher und gedruckte Rezepte, innerhalb der Gestaltungslösungen wird Wert gelegt. Der Schutz des Kulturguts einer Familie muss durch die Kommunikationswege, Nutzerverwaltung und Zugriffsrechtevergabe behandelt werden. Zusätzlich werden die Barrierefreiheit, der Datenschutz, die Nachhaltigkeit, die Instandhaltbarkeit, die Skalierbarkeit und die Erreichbarkeit untersucht und implementiert.
+Die Beteiligung, einer repräsentativen Nutzergruppe, an der Konzeption des Systems und der Priorisierung einzelner Anforderungen ist gewünscht und erforderlich.
+Denn hier zeigt sich, dass durch die Zusammenarbeit und die Evaluierung der Stakeholder, die Erfüllungsrate der Akzeptanzkriterien und die Größe der Zielgruppe, positiv beeinflusst wird.
+Die Anforderung konnten mittels Interviews und gemeinsamer Erarbeitung von User Stories konkretisiert werden. Des Weiteren wurden diese Anforderungen priorisiert und dadurch auch Konflikte zwischen den Anforderungen beseitigt.
+Die Evaluierungen der ersten Gestaltungslösungen hat die Gestaltung maßgeblich beeinflusst. Das bestehen des Interesses zeigt die korrekte Wahl des Vorgehens.
+Das Endergebnis macht deutlich, dass das gestalten eines Interaktiven Systems nach der DIN-EN-ISO 9241-210 ein wichtiger Teil der Entwicklung sozialer Netzwerke zum Austausch von Wissen und Erfahrungen ist.
+Die Entwickler von interaktiven Systemen, sollten sich ebenfalls mit der Zielgruppe befassen und sie in die Gestaltung mit einbeziehen um die Systeme menschenzentrierter zu gestalten. Für die Weiterentwicklung des Datenschutzes sind Forschungen an der PWA und Peer to Peer Technologie notwendig, denn sie würden, wenn sie mehr etabliert und mehr Funktionen bieten, eine noch bessere Alternative darstellen.
