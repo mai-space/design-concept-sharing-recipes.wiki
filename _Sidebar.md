@@ -15,7 +15,7 @@
 ## Prototypen
 * [Mobile Prototype](https://figma.fun/s3UhPh/view)
 * [Tablet Prototype](https://figma.fun/J30M9n)
-* [Desktop Prototype](https://www.figma.com/proto/0X6qAEbIXbhXPiSl1BfNGV/Praxisprojekt?node-id=523%3A21650&scaling=contain&page-id=101%3A3057&starting-point-node-id=523%3A25263&hide-ui=
+* [Desktop Prototype](https://www.figma.com/proto/0X6qAEbIXbhXPiSl1BfNGV/Praxisprojekt?node-id=523%3A21650&scaling=contain&page-id=101%3A3057&starting-point-node-id=523%3A25263&hide-ui=1)
 
 ### Projektphasen Issues
 0. [Projektplanung](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F1+)
