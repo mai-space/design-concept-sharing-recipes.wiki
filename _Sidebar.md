@@ -2,7 +2,6 @@
 * [Arbeitsmatrix](https://github.com/Inf166/PPSS21Mai/blob/main/Artefakte/Zeiterfassung/Arbeitsmatrix.md)
 * [Projektplan](https://github.com/Inf166/PPSS21Mai/wiki/Projektplan)
 * [Roadmap](https://github.com/Inf166/PPSS21Mai/wiki/Roadmap)
-* [Mobile Prototype](https://www.figma.com/proto/0X6qAEbIXbhXPiSl1BfNGV/Praxisprojekt?node-id=101%3A3243&scaling=scale-down&page-id=101%3A3057)
 * [Ideen für die Bachelorarbeit](https://github.com/Inf166/PPSS21Mai/wiki/Ideen-f%C3%BCr-die-Bachelorarbeit)
 * [Mögliche Technologien](https://github.com/Inf166/PPSS21Mai/wiki/M%C3%B6gliche-Technologien)
 
@@ -12,6 +11,11 @@
 * [📝 Meetings-Notizen](https://github.com/Inf166/PPSS21Mai/labels/Notizen)
 * [❓ Offene Fragen](https://github.com/Inf166/PPSS21Mai/labels/Frage)
 * [📆 Projektphasen](https://github.com/Inf166/PPSS21Mai/projects?query=is%3Aopen+sort%3Acreated-asc)
+
+## Prototypen
+* [Mobile Prototype](https://figma.fun/s3UhPh/view)
+* [Tablet Prototype](https://figma.fun/J30M9n)
+* [Desktop Prototype](https://www.figma.com/proto/0X6qAEbIXbhXPiSl1BfNGV/Praxisprojekt?node-id=523%3A21650&scaling=contain&page-id=101%3A3057&starting-point-node-id=523%3A25263&hide-ui=
 
 ### Projektphasen Issues
 0. [Projektplanung](https://github.com/Inf166/PPSS21Mai/issues?q=is%3Aissue+project%3AInf166%2FPPSS21Mai%2F1+)
