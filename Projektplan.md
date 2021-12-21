@@ -1,4 +1,4 @@
-![Gantt Diagramm](https://raw.githubusercontent.com/Inf166/PPSS21Mai/main/Artefakte/Projektplan/Ganttdiagramm%20-%20Stand%2010_04_2021.png?token=AJFD3IGFISCJGDFYBMFC5GDAPLDG2)
+![Gantt Diagramm](https://raw.githubusercontent.com/Inf166/PPSS21Mai/main/Artefakte/Projektplan/PPSS21_Mai_Ganttdiagramm%20-%20Stand%2010_04_2021.png?token=AJFD3IEYOF6VYM2PYR5FMSDBZMLBW)
 
 
 ### Erklärung
