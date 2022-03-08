@@ -5,9 +5,9 @@
 Die grünen Meilensteine stehen für die Workshops und Seminare des Praxisseminars.
 Die Phasen in Orange stehen für die einzelnen Projektabschnitte.
 Sie sind so angelegt, dass gegen Ende des Projekts die Präsentation und Dokumentation rechtzeitig für die Vorträge abgeschlossen sind.
-Jedoch arbeite ich in diesem Projekt hauptsächlich Agil, dementsprechen können die geschätzten Aufwände von der tatsächlichen Leistung in der [Arbeitsmatrix](https://github.com/Inf166/PPSS21Mai/blob/main/Artefakte/Zeiterfassung/Arbeitsmatrix.md) abweichen.
+Jedoch arbeite ich in diesem Projekt hauptsächlich Agil, dementsprechen können die geschätzten Aufwände von der tatsächlichen Leistung in der [Arbeitsmatrix](https://github.com/Inf166/design-concept-sharing-recipies/blob/main/Artefakte/Zeiterfassung/Arbeitsmatrix.md) abweichen.
 
-### [Aktuelle Schätzung](https://github.com/Inf166/PPSS21Mai/blob/main/Artefakte/Projektplan/Projektplanung.md) ist:
+### [Aktuelle Schätzung](https://github.com/Inf166/design-concept-sharing-recipies/blob/main/Artefakte/Projektplan/Projektplanung.md) ist:
 `Stand 10. April 2021`
 #### Vorgegebene Dauer des Praxisprojekts
 - 315 Stunden
@@ -53,4 +53,4 @@ Jedoch arbeite ich in diesem Projekt hauptsächlich Agil, dementsprechen können
 # Ideen für die Bachelorarbeit
 - Cooking Together (PeerToPeer WEBRTC Live Chat zum gemeinsamen Kochen)
 
-_Für die aktuellen Aufgaben und die aktuelle Phase bitte in die [Projekte](https://github.com/Inf166/PPSS21Mai/projects?query=is%3Aopen+sort%3Acreated-asc) und die [Issues](https://github.com/Inf166/PPSS21Mai/issues) schauen._
+_Für die aktuellen Aufgaben und die aktuelle Phase bitte in die [Projekte](https://github.com/Inf166/design-concept-sharing-recipies/projects?query=is%3Aopen+sort%3Acreated-asc) und die [Issues](https://github.com/Inf166/design-concept-sharing-recipies/issues) schauen._
