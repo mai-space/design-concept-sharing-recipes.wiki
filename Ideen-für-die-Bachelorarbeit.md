@@ -10,6 +10,10 @@
 * Diese Branches werden wieder in den Dev branch squash gemerged
 * Ein Merge von Dev auf Live bedeutet immer ein Release - nie unvollständig
 
+## Versions Tags
+Jede Version erhält einen Zutatennamen, zum Beispiel
+* v1.3 - Basilikum
+
 ## Deployment (Blue Green)
 * Es gibt 4 Umgebungen
     * Local
